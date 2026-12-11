@@ -209,19 +209,24 @@
     <script>
         // === 1. KONFIGURASI FIREBASE ===
         // GANTI dangan kode konfigurasi Firebase milikmu sendiri!
-        const firebaseConfig = {
-            apiKey: "AIzaSyBTbMk5rOhiCopo1AEKvp5JcJOf5Kz9Xwg",
+          // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyBTbMk5rOhiCopo1AEKvp5JcJOf5Kz9Xwg",
     authDomain: "for-my-love-7127.firebaseapp.com",
     databaseURL: "https://for-my-love-7127-default-rtdb.asia-southeast1.firebasedatabase.app",
     projectId: "for-my-love-7127",
     storageBucket: "for-my-love-7127.firebasestorage.app",
     messagingSenderId: "1033060229141",
     appId: "1:1033060229141:web:e5f3452c8096c525306e1c"
-        };
+  };
 
-        // Inisialisasi Firebase
-        firebase.initializeApp(firebaseConfig);
-        const db = firebase.database();
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
 
         // === 2. KONFIGURASI PIN KELUARGA ===
         const PIN_USER = "221126"; 
